@@ -16,3 +16,8 @@ TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje
 ## **Jednostavan dijagram arhitekture**
 
 <img width="586" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/39e51d92-0043-40c8-84f2-52425ba8e761">
+
+
+## **Dokumenti koji opisuju endpointe, funkcijske zahtjeve i bazu**
+1. [Funkcijski zahtjevi.pdf](https://github.com/user-attachments/files/17513609/Funkcijski.zahtjevi.pdf)
+

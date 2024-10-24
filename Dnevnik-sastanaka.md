@@ -27,4 +27,5 @@
     - Ana i Ena: prikaz pojednostavljenog dizajna u alatu Figma
     - Eni: pokrenuti dnevnik sastanaka u Wiki, prvi raspis funkcijskih zahtjeva
     - Sven: generiranje modela baze u dijagram
+    - Lovre: osnovni use case dijagrami
 

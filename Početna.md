@@ -10,5 +10,5 @@ TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje
 - **Leaderboard i Gamifikacija:**
     - Leaderboard rangira korisnike prema bodovima skupljenim izvršavanjem zadataka.
     - Bedževi i razine za postizanje određenih ciljeva.
-- **Praćenje zadataka:** Pratite status zadataka (npr. "Active", "Inactive", "In progress") i pratite napredak.
+- **Praćenje zadataka:** Pratite status zadataka (npr. "Full", "Available", "Finished", "Failed") i pratite napredak.
 - **ChatBot:** Personalizirani ChatBot koji pomaže korisnicima u korištenju aplikacije i odgovara na pitanja.

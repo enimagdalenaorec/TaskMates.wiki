@@ -1,2 +1,30 @@
 # Dnevnik sastanaka
+---
+**13.10.2024. Uvodni sastanak**
+- Upoznavanje tima
+- Prijedlog vlastite teme
+- Površinska rasprava novog prijedloga teme
+- Rasprava o alatima i frameworcima
+- ZAKLJUČAK:
+    - backend: Django
+    - frontend: Angular
+    - baza: Postgre
+    - tema: TaskMates
+    - front: Eni, Ana, Ena
+    - back: Tomislav, Sven, Lovre, Vito
+
+---
+**17.10.2024 Razrada teme nakon prvobitnog komentara nositelja**
+- Dodavanje vanjskih servisa
+- Detaljnije razrađene funkcionalnosti
+- Produbljena težina teme
+
+---
+**24.10.2024. Skiciranje izgleda stranica i osnovnih funkcionalnosti, prvobitan model baze**
+- Na papiru skicirane sve stranice uz paralelnu diskusiju o funkcijalnostima
+- Popratni model baze
+- Dodjela zadataka do druge laboratorijske vjezbe (25.10.2024.):
+    - Ana i Ena: prikaz pojednostavljenog dizajna u alatu Figma
+    - Eni: pokrenuti dnevnik sastanaka u Wiki, prvi raspis funkcijskih zahtjeva
+    - Sven: generiranje modela baze u dijagram
 

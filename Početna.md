@@ -5,7 +5,7 @@ TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje
 
 ## **Značajke**
 - **Upravljanje grupama:** Kreirajte grupe (npr. "Cimerstvo" ili "Obitelj") i pozovite članove putem koda ili linka za pridruživanje.
-- **Dodjela zadataka:** Dodajte zadatke s definiranom težinom (1-5), vremenskim rokom, optimalnom količinom ljudi potrebnih za zadatak te mu dodjelite simbol koji će kasnije biti vidljiv u kalendaru.
+- **Dodjela zadataka:** Dodajte zadatke s definiranom težinom, odnosno broj bodova koje će nositi (100-500), vremenskim rokom, optimalnom količinom ljudi potrebnih za zadatak te mu dodjelite simbol koji će kasnije biti vidljiv u kalendaru.
 - **Leaderboard i Gamifikacija:**
     - Leaderboard rangira korisnike prema bodovima skupljenim izvršavanjem zadataka.
     - Bedževi i razine za postizanje određenih ciljeva.

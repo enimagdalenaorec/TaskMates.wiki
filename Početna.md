@@ -2,7 +2,6 @@
 
 TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje kućanskih poslova unutar zajednica poput cimerstva, obitelji ili prijateljskih grupa. Aplikacija omogućuje kreiranje grupa, dodavanje zadataka, definiranje težine i rokova te praćenje izvršavanja zadataka putem Leaderboarda i raznih statistika.
 
----
 
 ## **Značajke**
 - **Upravljanje grupama:** Kreirajte grupe (npr. "Cimerstvo" ili "Obitelj") i pozovite članove putem koda ili linka za pridruživanje.
@@ -12,3 +11,8 @@ TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje
     - Bedževi i razine za postizanje određenih ciljeva.
 - **Praćenje zadataka:** Pratite status zadataka (npr. "Full", "Available", "Finished", "Failed") i pratite napredak.
 - **ChatBot:** Personalizirani ChatBot koji pomaže korisnicima u korištenju aplikacije i odgovara na pitanja.
+
+
+## **Jednostavan dijagram arhitekture**
+
+<img width="586" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/39e51d92-0043-40c8-84f2-52425ba8e761">

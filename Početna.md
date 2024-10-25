@@ -19,5 +19,4 @@ TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje
 
 
 ## **Dokumenti koji opisuju endpointe, funkcijske zahtjeve i bazu**
-1. [Funkcijski zahtjevi.pdf](https://github.com/user-attachments/files/17513609/Funkcijski.zahtjevi.pdf)
-
+1.  [Funkcijski zahtjevi.pdf](https://github.com/user-attachments/files/17517897/Funkcijski.zahtjevi.pdf)

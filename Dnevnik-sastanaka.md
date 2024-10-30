@@ -29,3 +29,12 @@
     - Sven: generiranje modela baze u dijagram
     - Lovre: osnovni use case dijagrami
 
+---
+**30.10.2024. Postavljanje Djanga i razrada arhitekture**
+- Rasprava o rutama i controllerima
+- TODO:
+    - Raščlani viewes po entitetima i nazovi ih controlleri
+    - Dodaj repozitorije po tim grupama (komunikacija s bazom)
+    - Mock repozitorija (harcodirani responsevi za svaku rutu)
+    - OAuth 2.0 (i kombiniranje s tokenima)
+

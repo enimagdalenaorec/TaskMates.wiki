@@ -38,3 +38,12 @@
     - Mock repozitorija (harcodirani responsevi za svaku rutu)
     - OAuth 2.0 (i kombiniranje s tokenima)
 
+---
+**6.11.2024. Dodjela zadataka i prvi planovi**
+- Lovre i Sven: mock ruta
+- Vito: postavljanje enititeta, veza s bazom
+- Tomislav i Eni: proučavanje i postavljanje OAuth 2.0 na backendu/frontendu
+- Ena: Create Group i Create Task funkcionalnost
+- Ana: My Groups funkcionalnost
+
+

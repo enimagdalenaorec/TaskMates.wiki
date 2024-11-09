@@ -1,0 +1,2 @@
+# Uvod
+Prije čitanja dokumentacije teme TaskMates, bitno je znati da ovu dokumentaciju prate use case, sekvencijski i dijagrami razreda, zajedno sa priloženim temeljnim dokumentima o zahtjevima, arhitekturi i endpointovima koji se nalaze na Početnoj stranici Wiki sektora repozitorija. Na ovoj stranici biti će detaljnije opisane funkcionalnosti te će se moći pratiti svi "flowovi" koji čine ugodan user experiance!

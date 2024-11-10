@@ -13,6 +13,50 @@ TaskMates je web aplikacija koja korisnicima omogućuje organizaciju i praćenje
 - **Praćenje zadataka:** Pratite status zadataka (npr. "Full", "Available", "Finished", "Failed") i pratite napredak.
 - **ChatBot:** Personalizirani ChatBot koji pomaže korisnicima u korištenju aplikacije i odgovara na pitanja.
 
+## **Pokretanje Frontenda**
+Prvo pokretanje:
+- Ukoliko nemate instaliran Angular treba ga globalno instalirati s naredbom: npm install -g @angular/cli
+- U folderu gdje je frontend (task-mates) izvrsiti naredbu: npm install (kako biste u folder povukli sve potrebne pakete iz node modules)
+- U folderu gdje je frontend (task-mates) izvrsiti naredbu: ng serve
+- Otvorit adresu u browseru (vjerojatno localhost:4200)
+
+Svako sljedeće pokretanje:
+- U folderu gdje je frontend (task-mates) izvrsiti naredbu: ng serve
+- Otvorit adresu u browseru (vjerojatno localhost:4200)
+
+## **Pokretanje Backenda**
+Potrebno: Python 3.x.x (najnovija verzija je 3.13.0, ali bi i starije verzije trebale biti ok) Visual Studio Code
+
+Postupak prije 1. pokretanja:
+
+- Ako ExecutionPolicy nije RemoteSigned (to se može pogledati u poweshellu sa komandom Get-ExecutionPolicy) potrebno ga postaviti sa Set-ExecutionPolicy RemoteSigned (Powershell je potrebno runnati kao admin)
+
+- Nakon toga potrebno instalirati virtual environment preko powershella: pip install virtualenv (ako imate pip u PATH-u) ili py -m pip install virtualenv (ako ne radi instalirajte noviju verziju pythona)
+
+Postupak pri pokretanju:
+
+- U VSC-u otvorite folder Backend
+
+- U terminalu VSC-a u direktoriju Backend runnate komandu py -m venv myenv To će stvoriti virtualno okruženje
+
+- Onda runnate kommandu myenv/Scripts/Activate Sada bi trebali biti u virtualnom okruženju (prije direktorija u terminalu će pisati (myenv) zelenim slovima)
+
+- Zatim runnate pip install -r requirements.txt Ovo će instalirati sve pakete koji se koriste za backend, uključujući i django
+
+- Za pokrenuti django server potrebno je runnati komandu py manage.py runserver Sa Ctrl+C se gasi server
+ 
+**Potrebni paketi koje treba instalirati:**
+pip uninstall django-allauth
+pip install django-allauth
+
+pip install --upgrade cryptography
+
+pip uninstall requests
+pip install requests
+
+pip install django-cors-headers
+
+
 
 ## **Jednostavan dijagram arhitekture**
 

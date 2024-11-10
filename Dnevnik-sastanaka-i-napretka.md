@@ -57,7 +57,7 @@
 ---
 **Tjedan prije checkpointa**
 - Tomislav: potpuni deployment na server
-- Eni, Lovre, Ana, Ena: usklađivanje git brancheva i merganje u dev te zatim prebacivanje na master
+- Eni, Ana: usklađivanje git brancheva i merganje u dev te zatim prebacivanje na master
 
 
 

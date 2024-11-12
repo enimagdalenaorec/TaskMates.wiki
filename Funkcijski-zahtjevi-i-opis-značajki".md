@@ -1,13 +1,5 @@
 # Uvod
-Prije čitanja dokumentacije aplikacije TaskMates, bitno je znati da ovu dokumentaciju prate use case, sekvencijski i dijagrami razreda, zajedno sa priloženim temeljnim dokumentima o zahtjevima, arhitekturi i endpointovima koji se nalaze na Početnoj stranici Wiki sektora repozitorija. Na ovoj stranici biti će detaljnije opisane funkcionalnosti te će se moći pratiti svi "flowovi" koji čine ugodan user experiance! Sve slike priložene na ovoj stranici su snimke zaslona iz dizajn alata Figma, u kojem smo prije razvoja same aplikacije skicirali izglede i funkcije teme (https://www.figma.com/design/kYgnIQ1aTYT6AlMjZ1G8K3/Untitled?node-id=4-5&node-type=canvas&t=YnXI8yZRF534XqaV-0).
-
----
-# Arhitektura
-Backend se ostvaruje pomoću frameworka Django čije su glavne stavke kontroleri koji prosljeđuju i čekaju informacije iz dubljih slojeva. Frontend se ostvaruje pomoću frameworka Angular čije su glavne stavke komponente koje se sastoje od html, css i typescript datoteka koje informacije dijele međusobno i sa servisima. 
-
----
-# Komunikacija frontenda i backenda, backenda i baze
-Svaka potreba za prikazom informacija zahtjeva poziv na backend. Angular će tada u typescript datoteci komponente pomoću HttpClienta pozvati rutu backenda, što znači da backend tada mora biti runnan te otvoren na zahtjeve sa adrese Angulara; localhost:4200 (podešen CORS Policy). Backend dočeka zahtjev na određenoj ruti kontrolera (api/ime_kontrolera/ime_metode). U prvim stadijima razvoja aplikacije nije isprogramirana veza backenda i baze jer za to moraju biti spremni i repozitoriji i ostali slojevi backenda, stoga smo prvo priredili mock kontrolere. Oni se nalaze na backendu u folderu apps u datoteci views.py, te vraćaju hardcodirane vrijednosti kako bi front mogao razvijati izgled stranica. To je pogodno jer front već sada može imati uvid u oblik objekata koje kasnije može očekivati i od stvarnih kontrolera. Stvarni kontroleri prosljeđivat će obrađene objekte do repozitorija koji ostvaruje komunikaciju s bazom, te će isto tako primati informacije iz baze te ih slagati u objekte koje će slati frontendu.
+Prije čitanja dokumentacije aplikacije TaskMates, bitno je znati da ovu dokumentaciju prate use case, sekvencijski i dijagrami razreda, zajedno sa priloženim temeljnim dokumentima o zahtjevima, arhitekturi i endpointovima koji se nalaze u dokumentaciji Wiki sektora repozitorija (stranica numerirane 1. do 7.). Na ovoj stranici biti će detaljnije opisane funkcionalnosti te će se moći pratiti svi "flowovi" koji čine ugodan user experiance! Sve slike priložene na ovoj stranici su snimke zaslona iz dizajn alata Figma, u kojem smo prije razvoja same aplikacije skicirali izglede i funkcije teme (https://www.figma.com/design/kYgnIQ1aTYT6AlMjZ1G8K3/Untitled?node-id=4-5&node-type=canvas&t=YnXI8yZRF534XqaV-0).
 
 ---
 # Zahtjevi i endpointi (pojašnjavanje funkcionalnosti)

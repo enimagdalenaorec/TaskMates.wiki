@@ -2,7 +2,7 @@
 
 ## 1. sastanak
 * Datum: 13. listopada 2024.
-* Prisustvovali: Svi
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak, T. Kušek
 * Teme sastanka:
 - Upoznavanje tima
 - Prijedlog vlastite teme
@@ -18,7 +18,7 @@
 
 ## 2. sastanak
 * Datum: 17. listopada 2024.
-* Prisustvovali: Svi
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak, T. Kušek
 * Teme sastanka:
 - Razrada teme nakon prvobitnog komentara nositelja
 - Dodavanje vanjskih servisa; Kalendar, ChatBot, Gamify...
@@ -27,7 +27,7 @@
 
 ## 3. sastanak
 * Datum: 24. listopada 2024.
-* Prisustvovali: Svi
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak, T. Kušek
 * Teme sastanka:
 - Skiciranje izgleda stranica i osnovnih funkcionalnosti, prvobitan model baze
 - Na papiru skicirane sve stranice uz paralelnu diskusiju o funkcijalnostima
@@ -40,7 +40,7 @@
 
 ## 4. sastanak
 * Datum: 30. listopada 2024.
-* Prisustvovali: Svi
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak, T. Kušek
 * Teme sastanka:
 - Postavljanje Djanga i razrada arhitekture
 - Rasprava o rutama i controllerima
@@ -51,7 +51,7 @@
 
 ## 5. sastanak
 * Datum: 6. studeni 2024.
-* Prisustvovali: Svi
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak, T. Kušek
 * Teme sastanka:
 - Raspodijela posla
 - Vito: postavljanje enititeta, veza s bazom, postavljanje superadmina i admin dijela Djanga
@@ -62,7 +62,7 @@
 
 ## 6. sastanak
 * Datum: 8. studeni 2024.
-* Prisustvovali: Svi
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak, T. Kušek
 * Teme sastanka:
 - Raspodijela posla
 - Ena: sekvencijski dijagrami, dijagrami razreda
@@ -74,7 +74,7 @@
 
 ## 7. sastanak
 * Datum: 10. studeni 2024.
-* Prisustvovali: Eni, Ana, Tomislav
+* Prisustvovali: E. M. Oreč, A. Gašperov, T. Kušek
 * Teme sastanka:
 - Raspodijela posla
 - Tomislav: potpuni deployment na server
@@ -82,11 +82,27 @@
 
 ## 8. sastanak
 * Datum: 10. studeni 2024.
-* Prisustvovali: Eni, Ena
+* Prisustvovali: E. M. Oreč, E. Dvojak
 * Teme sastanka:
 - Dovršavanje dokumentacije
 - Ena: prve četiri stavke
 - Eni: ostale stavke
+
+## 9. sastanak
+* Datum: 12. siječnja 2025.
+* Prisustvovali: E. M. Oreč, A. Gašperov, L. Marasović, S. Đukić, A. V. Šprljan, E. Dvojak 
+* Teme sastanka:
+- Problem: prikazivanje slika te njihovo spremanje u bazu - popravljeno
+- Definiranje testnih slučajeva
+- Raspodjela posla:
+- Lovre i Ana: ispraviti dvije minimalne greške uočene na sastanku
+- Vito i Tomislav: prenamijeniti bazu za gameifying i implementirati vanjski mail servis za notifikacije
+- Lovre i Eni: implementirati grupni chat
+- Sven: provesti testove
+- Ena: dovršiti dokumentaciju
+- Ana: rad na prezentaciji
+
+
 
 
 # Plan rada

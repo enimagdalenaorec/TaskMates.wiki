@@ -151,11 +151,19 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-_dio 1. i 2. revizije_
+Tijekom izrade aplikacije identificirali smo nekoliko tehničkih izazova:
 
 1. izazov: Postavljanje Djanga
     - RJEŠENJE: u rezerviranoj dvorani smo svi zajedno rješavali probleme postavljanja pozornim praćenjem tutorijala
 2. izazov: OAuth autorizacija
     - RJEŠENJE: video tutorijal, praćenje uputa s više stranica
+3. izazov: Povezivanje frontenda i backenda: 
+    - RJEŠENJE: Integracija između Angular frontenda i Django backenda zahtijevala je precizno definiranje API-jeva i obradu složenih zahtjeva za podacima. Problem smo riješili koristeći detaljnu dokumentaciju i resurse zajednice.
+4. izazov: Implementacija real-time komunikacije: 
+    - RJEŠENJE: Integracija StreamChat servisa zahtijevala je dodatno istraživanje zbog tehničkih specifičnosti biblioteke, no uspješno smo postigli željene funkcionalnosti zahvaljujući suradnji svih članova tima.
+5. izazov: Gamifikacija i vizualizacija metrika: 
+    - RJEŠENJE: Korištenje Geckoboards alata bilo je novo iskustvo za tim. Prilagodili smo se učenjem kroz online resurse i eksperimentiranjem.
+6. izazov: Pravilno raspolaganje vremenom:
+    - RJEŠENJE: Redoviti sastanci za praćenje napretka, određivanje internih rokova za implementacije kako bismo si ostavili vremena za riješiti nepredviđene poteškoće.
 
 

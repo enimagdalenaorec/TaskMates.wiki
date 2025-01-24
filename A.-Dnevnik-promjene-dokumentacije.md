@@ -10,4 +10,10 @@
 | 1.1  | Prilagodba strukture dokumentacije prema predlošku                             | Ena Dvojak           | 3.1.2025. |
 | 1.2  | Proširenje detaljnog opisa aplikacije    | Ena Dvojak           | 4.1.2025. |
 | 1.3  | Ažuriranje denvnika sastajanja      | Ena Dvojak           | 14.1.2025. |
+| 1.4  | Dodavanje poglavlja vezano uz ispitivanje programskog rješenja    | Ena Dvojak, Sven Đukić           | 15.1.2025. |
+| 1.5  | Opis tehnologija za izradu aplikacije      | Ena Dvojak           | 15.1.2025. |
+| 1.6  | Dodavanje potrebnih dijagrama     | Ena Dvojak, Sven Đukić           | 20.1.2025. |
+| 1.7  | Zaključak i budući rad     | Ena Dvojak           | 23.1.2025. |
+| 1.8  | Proširenje opisa baze podataka    | Ena Dvojak           | 23.1.2025. |
+| 2.0  | Završna verzija dokumentacije projekta      | Ena Dvojak           | 24.1.2025. |
 
